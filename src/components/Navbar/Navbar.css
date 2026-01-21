@@ -1,0 +1,55 @@
+.navbar{
+    display: flex;
+    width: 100%;
+    height: 60px;
+    overflow: hidden;
+    position: fixed;
+    gap: 50px;
+    justify-content: space-between;
+    padding: 10px 10px;
+   
+}
+.nav-user{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.nav-user img{
+    width: 40px;
+    border-radius: 60%;
+    background-position: center;
+}
+.nav-list {
+    display: flex;
+    gap: 50px;
+    
+    
+}
+
+.nav-list a{
+    padding: 10px 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+
+}
+.nav-list a span{
+    color: 	#8cefef;
+}
+.nav-list a:hover{
+    color: #FFCEE6;
+}
+.nav-list Link{
+    cursor: pointer;
+}
+.nav-list a,
+.nav-list span {
+  cursor: pointer;      /* Makes cursor a pointer on hover */
+  text-decoration: none; /* Optional: removes underline */
+  color: inherit;        /* Keep existing color */
+  margin-right: 20px;    /* Spacing between links */
+  transition: color 0.3s; /* Smooth color change on hover */
+}
+
+

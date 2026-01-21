@@ -1,0 +1,100 @@
+/* ===== MAIN LAYOUT ===== */
+.about {
+  display: flex;
+  align-items: center;
+  padding: 60px;
+  gap: 40px;
+}
+
+/* ===== LEFT SIDE ===== */
+.about-dec {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.about-head {
+  font-size: 40px;
+  line-height: 1.2;
+}
+
+.about-head span {
+  color: #dd94b7;
+}
+
+.about-para {
+  font-size: 15px;
+  color: #555;
+  max-width: 500px;
+}
+
+/* ===== RIGHT SIDE ===== */
+.about-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+/* ===== PROFILE WRAPPER ===== */
+.profile-wrapper {
+  position: relative;
+  width: 320px;
+  height: 420px;
+
+}
+.profile-wrapper:hover{
+  transform: scale(1.1);
+  
+}
+
+/* Purple background */
+.color-bg {
+  position: absolute;
+  width: 100%;
+  height: 80%;
+  background: #e9a9c8;
+  border-radius: 0 0 180px 180px;
+  top: 70px;
+  z-index: 1;
+}
+
+/* Main image */
+.profile-img {
+  position: relative;
+  width: 100%;
+  z-index: 2;
+  transform: translateY(-20px);
+}
+
+/* ===== FLOATING ICONS ===== */
+.float-img {
+  position: absolute;
+  width: 40px;
+  padding: 6px;
+  background: rgb(107, 254, 237);
+  border-radius: 12px;
+  z-index: 3;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Icon positions */
+.icon-css {
+  top: 90px;
+  left: -25px;
+}
+
+.icon-js {
+  top: 160px;
+  right: -30px;
+}
+
+.icon-html {
+  bottom: 120px;
+  left: -25px;
+}
+
+.icon-react {
+  bottom: 60px;
+  right: -25px;
+}
